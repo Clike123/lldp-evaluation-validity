@@ -1,5 +1,10 @@
 [
   {
+    "path": "README.md",
+    "bytes": 2830,
+    "sha256": "5fb87b48cfe27e9faabd0b09a813c76d4b647f3e28fd6bec761769cd3b1679ef"
+  },
+  {
     "path": "figure_inputs/figure6_values.json",
     "bytes": 484,
     "sha256": "27bdf1629051ab4e6e8b95df3f88a2214784a062f0ca47366a5e8e3d7538bcd8"
@@ -180,6 +185,11 @@
     "sha256": "9078b59daad29e628a70d651741896badd4786ab324df8e25e80b681dbe609c7"
   },
   {
+    "path": "literature/README.md",
+    "bytes": 945,
+    "sha256": "04308c2c26459eb4e51a198f4fb03344174271e87b2151d90d030dbd2f1c06a8"
+  },
+  {
     "path": "literature/glance_original_paper_v28.md",
     "bytes": 1338,
     "sha256": "baa75a7874ecd13d0b51b5cb4150eebdf5324fe05984c20895da1d0f075b1032"
@@ -195,11 +205,6 @@
     "sha256": "451c5792839852c244c12a1d92728767882e3abfab7af83e5731724484f80eda"
   },
   {
-    "path": "literature/README.md",
-    "bytes": 945,
-    "sha256": "04308c2c26459eb4e51a198f4fb03344174271e87b2151d90d030dbd2f1c06a8"
-  },
-  {
     "path": "literature_coding_v28.csv",
     "bytes": 855,
     "sha256": "e99904cc0077e77fa8b923f537b1613e1e49d6d33c5527cbf38cebccb138e163"
@@ -213,11 +218,6 @@
     "path": "method_selection_runs.json",
     "bytes": 14453,
     "sha256": "65fcc3a918cc716b434b2f9e58ecc5b37899f480a6dca163e539d28b5ac2b289"
-  },
-  {
-    "path": "README.md",
-    "bytes": 2628,
-    "sha256": "97553c0eb517430aed2d003955389fb357e28f534eb7c6e7aeebd436b072e597"
   },
   {
     "path": "reproducibility/code/analysis/top_tier_upgrade/common/__init__.py",
@@ -1993,6 +1993,81 @@
     "path": "reproducibility/source_inventory.json",
     "bytes": 6901,
     "sha256": "85b7d731f176322acafe87a2dc3b1dcefcbcedb72e00e840d35df046934cd8c3"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/A_18_trajectories.csv",
+    "bytes": 10868,
+    "sha256": "f73d0f64cef42993061aabbcf01646a14ba00ac8ab41f9f1200226b4ba37428b"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/A_5400_validation_rounds.csv",
+    "bytes": 325383,
+    "sha256": "f0e2f35b6387dc2fbbac702f38418f127aa83c67a2b1025350a9a07d881510ce"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/A_Table8_six_intervals.csv",
+    "bytes": 4118,
+    "sha256": "6e258d9f242b8be5ad7886007db5ce5d52d7ecfde343cf62e12fc4b0bf609ebc"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/C_16200_validation_rounds.csv",
+    "bytes": 930059,
+    "sha256": "1f8a6124ab24a02045e499ccfa9473dadc18835a065e41e982b30c912eeef4bc"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/C_18_project_learner_cells.csv",
+    "bytes": 2382,
+    "sha256": "a7069f04a6329c5efd88b3bde400f63cca39ac80aa12552b375ce04c22608356"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/C_54_fits.csv",
+    "bytes": 26212,
+    "sha256": "3821cb9aede27c3dad34620ab40aa50d40a2813cfb4b572c134a1352520475f8"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/C_jruby_six_fits.csv",
+    "bytes": 4926,
+    "sha256": "529cedb6a02ff3e83078d2540d4f28aa876aaa010f212bb817d6315f67a93ab9"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/README.md",
+    "bytes": 2578,
+    "sha256": "e8f413cfc09c6654df88827c391102c754b7a5e997905bce0bac68f029073f3b"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/aggregate_reselection.py",
+    "bytes": 4551,
+    "sha256": "edba2c500c4ab10c331a68480ff1d293b9ff01b7ee8d72f605b2afb6171e5dbc"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/replay_ac.py",
+    "bytes": 13718,
+    "sha256": "19e54a6f1acd5b84063fc1f3dc9a8993e182829538b9d92fc94c3bc528f9ebf5"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/reselect.py",
+    "bytes": 8795,
+    "sha256": "cd3adce64089a685a2a72de43f028d2589f4dc29b3f0b9ae3745b6992025cba4"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/reselection_180_refits.csv",
+    "bytes": 49419,
+    "sha256": "8b5d8dfb358c5067ac9e72813ff453d799e3198a79b771416082eac7bf4878cd"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/reselection_six_cells.csv",
+    "bytes": 1587,
+    "sha256": "1c4537adb1a88590bc6b5cfa8a0b01992b4b87ec1b3074c1e20e92dd1a03aa61"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/summarize_ac.py",
+    "bytes": 8045,
+    "sha256": "df5a2d5d4f52b16d5ff8bbf374727858422800ff922ee1570dafc199f251d39d"
+  },
+  {
+    "path": "reproducibility/tie_rule_replay/validation_54000_rounds.csv",
+    "bytes": 2914190,
+    "sha256": "b892a8141a700a75cb7bb7b5d8a78965124c1bbf47f907ad5502c9a4b77f0e8c"
   },
   {
     "path": "table_index.json",

@@ -1,6 +1,8 @@
-# Supporting archive — RESS preparation, 2026-10-22
+# Supporting archive — prepared 2026-10-22, updated 2026-12-08
 
-For: Evaluating Line-Level Defect Prediction: Comparison Units, Candidate Domains, and Validation Objectives.
+For: Evaluating Line-Level Defect Prediction: Comparison Populations, Candidate Domains, and Validation Objectives.
+
+The archive is `supporting_data.zip`; `manifest_sha256.json` lists the SHA-256 checksum of every file inside it. The same README and manifest are also stored at the zip root. The 2026-12-08 update adds `reproducibility/tie_rule_replay/` (data and scripts behind Supplementary Section N); every previously published data file remains byte-identical.
 
 ## Contents
 - `figure_inputs/`: retained inputs used to draw the paper figures.
@@ -14,6 +16,7 @@ For: Evaluating Line-Level Defect Prediction: Comparison Units, Candidate Domain
 - `reproducibility/configuration_selection_identity.csv`: retained final-round model/configuration selections.
 - `reproducibility/code/`: selected implementation modules and dependencies copied from the study project.
 - `reproducibility/saved_runs/`: saved manifests, trajectories, selection records and refit effects.
+- `reproducibility/tie_rule_replay/`: added 2026-12-08; replay data and scripts behind Supplementary Section N (all four validation/test tie-rule combinations for Designs A, B and C).
 - `manifest_sha256.json`: relative file paths, sizes and SHA-256 checksums for this archive.
 
 ## Scope and use
